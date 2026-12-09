@@ -1,0 +1,18 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morrow & Muse | Brand Identity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="canvas">
+    <div class="logo">
+      <img src="logo.svg" alt="Morrow and Muse logo">
+    </div>
+    <p class="caption">BRAND IDENTITY · EST. 2026</p>
+  </main>
+</body>
+</html>
